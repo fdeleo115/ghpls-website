@@ -25,12 +25,12 @@ caseTitle: R. v. Lafferty
 caseSummary: Examining the application of the self-defence test, with particular
   emphasis on interpreting force and the reasonableness of an accused person's
   response.
-cardWidth: normal
+cardWidth: wide
 photo: /assets/uploads/5cd0893d-5682-4f9c-aa90-e55cd0eed6ad.jpeg
 photoSize: cover
-photoHeight: medium
+photoHeight: tall
 photoZoom: 1
-photoPosition: 51% 36%
+photoPosition: 53% 30%
 extraPhotos:
   - photoPosition: center
     photoSize: cover
