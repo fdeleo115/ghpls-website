@@ -11,6 +11,15 @@ competitors:
   - name: Christabell Zalwango
 host: Western University
 caseTitle: Société de l’Acadie du Nouveau-Brunswick v. Canada (Prime Minister)
+caseSummary: "Société de l'Acadie du Nouveau-Brunswick v. Canada (Prime
+  Minister), 2026 SCC 22 asked whether the Charter allows a unilingual
+  Lieutenant Governor in New Brunswick, the country's sole officially bilingual
+  province, after the 2019 appointment of Brenda Murphy. In a 6–3 decision, the
+  Supreme Court said no: because the office is inseparable from the one person
+  who holds it, the equal status s. 16(2) gives English and French requires an
+  appointee who can work in both. The Court chose a declaration over undoing
+  Murphy's appointment, while the dissent found no such requirement in the
+  Charter and would have left the choice to the executive."
 cardWidth: normal
 photo: /assets/uploads/412e4cf8-dad6-4a21-993e-5efa459e6313.jpeg
 photoSize: cover
