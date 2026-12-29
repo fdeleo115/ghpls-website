@@ -3,7 +3,7 @@ competition: Highland Cup
 year: 2026
 date: 2026-12-06T21:50:00.000Z
 results:
-  - award: Champion
+  - award: Champions
     recipients: Francesco Deleo & Christabell Zalwango
     type: placement
   - award: Semi-Finalists
