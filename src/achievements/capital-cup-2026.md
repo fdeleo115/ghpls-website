@@ -33,7 +33,7 @@ photo: /assets/uploads/whatsapp-image-2026-11-21-at-17.51.31.jpeg
 photoSize: cover
 photoHeight: tall
 photoZoom: 1
-photoPosition: center
+photoPosition: 46% 37%
 extraPhotos:
   - photoPosition: center
     photoSize: cover
