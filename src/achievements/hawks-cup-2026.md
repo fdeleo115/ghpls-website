@@ -25,7 +25,14 @@ competitors:
 location: ""
 host: Laurier
 caseTitle: R. v. Samaniego
-caseSummary: Do a trial judge's evidentiary and trial management powers overlap?
+caseSummary: "R. v. Samaniego, 2022 SCC 9 asked how far a trial judge's trial
+  management power goes in limiting defence cross-examination of a key Crown
+  witness, here a security guard in a gun possession case. In a 6–3 decision,
+  the Supreme Court upheld the conviction: judges can cut off misleading,
+  repetitive or irrelevant questioning, but cannot exclude relevant, material
+  evidence just for efficiency. One ruling was partly wrong but harmless; the
+  dissent saw it as a serious evidentiary error and would have ordered a new
+  trial."
 cardWidth: normal
 photo: /assets/uploads/img_0016.jpeg
 photoSize: cover
