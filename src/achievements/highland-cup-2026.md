@@ -22,9 +22,14 @@ competitors:
   - name: Lucas Iafarate
 host: UofT Scarborough
 caseTitle: R. v. Lafferty
-caseSummary: Examining the application of the self-defence test, with particular
-  emphasis on interpreting force and the reasonableness of an accused person's
-  response.
+caseSummary: R. v. Lafferty, 2026 SCC 38 asked whether self-defence could excuse
+  a Yellowknife driver who, afraid of a confrontation, sped up and swerved to
+  dislodge a woman clinging to her truck, killing her. A unanimous five-judge
+  Court left the conviction for dangerous driving causing death in place, ruling
+  from the bench and largely adopting the N.W.T. Court of Appeal majority's
+  reasons. That majority accepted the trial judge's findings that the driver's
+  fear, though real, was not objectively reasonable, and that her reaction went
+  much too far.
 cardWidth: normal
 photo: /assets/uploads/5cd0893d-5682-4f9c-aa90-e55cd0eed6ad.jpeg
 photoSize: cover
