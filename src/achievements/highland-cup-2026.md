@@ -30,7 +30,7 @@ photo: /assets/uploads/5cd0893d-5682-4f9c-aa90-e55cd0eed6ad.jpeg
 photoSize: cover
 photoHeight: medium
 photoZoom: 1
-photoPosition: center
+photoPosition: 51% 36%
 extraPhotos:
   - photoPosition: center
     photoSize: cover
